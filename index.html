@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Me</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: linear-gradient(120deg, #283eaa 0%, #19f0ff 100%);
+        margin: 0;
+        padding: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        color: #fff;
+      }
+
+      .card {
+        background: rgba(0, 0, 0, 0.6);
+        padding: 30px;
+        border-radius: 20px;
+        text-align: center;
+        max-width: 400px;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+      }
+
+      .card img {
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+        object-fit: cover;
+        margin-bottom: 15px;
+        border: 3px solid #19f0ff;
+      }
+
+      h1 {
+        font-size: 26px;
+        margin-bottom: 10px;
+      }
+
+      p {
+        font-size: 16px;
+        margin: 10px 0;
+      }
+
+      .extra {
+        display: none;
+        margin-top: 15px;
+        font-size: 14px;
+        color: #ddd;
+      }
+
+      button {
+        margin-top: 20px;
+        padding: 10px 20px;
+        border: none;
+        background: #19f0ff;
+        color: #000;
+        font-weight: bold;
+        border-radius: 10px;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+
+      button:hover {
+        background: #0fbbd4;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <img src="image.jpg" alt="Profile Picture" />
+      <h1>Hello, I'm Jalil 👋</h1>
+      <p>
+        I am Jalil H. Abubacar, an Information Technology student passionate
+        about creating innovative digital solutions that combine functionality
+        with great user experience.
+      </p>
+
+      <div class="extra" id="extra">
+        <p>💻 I enjoy working with Reactjs and web technologies.</p>
+        <p>🎮 I love gaming and designing fun experiences.</p>
+        <p>📚 Currently working on my Capstone about Web system.</p>
+      </div>
+
+      <button onclick="toggleExtra()">More About Me</button>
+    </div>
+
+    <script>
+      function toggleExtra() {
+        const extra = document.getElementById("extra");
+        if (extra.style.display === "block") {
+          extra.style.display = "none";
+        } else {
+          extra.style.display = "block";
+        }
+      }
+    </script>
+  </body>
+</html>
